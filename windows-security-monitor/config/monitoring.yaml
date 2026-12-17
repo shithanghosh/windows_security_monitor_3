@@ -1,0 +1,25 @@
+# Configuration for Windows Security Monitoring modules
+system_inventory:
+  enabled: true
+  interval_seconds: 3600
+windows_firewall:
+  enabled: true
+  interval_seconds: 300
+open_ports:
+  enabled: true
+  interval_seconds: 600
+windows_services:
+  enabled: true
+  interval_seconds: 600
+windows_update:
+  enabled: true
+  interval_seconds: 3600
+network_connections:
+  enabled: true
+  interval_seconds: 300
+windows_event_logs:
+  enabled: true
+  interval_seconds: 300
+process_monitoring:
+  enabled: true
+  interval_seconds: 300
